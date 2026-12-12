@@ -6,6 +6,7 @@
 <title>Goldbach Conjecture Verification Beyond 4×10^18, Live</title>
 <meta name="description" content="Goldbach conjecture verification from 4×10^18 to 5×10^18, continuing Oliveira e Silva, Herzog and Pardi (2014). Live GPU check, plus their paper's tables recomputed.">
 <link rel="canonical" href="https://goldbach.net01.io/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="alternate" type="text/markdown" href="https://goldbach.net01.io/llms.txt" title="Site summary for AI agents">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121212">
@@ -39,6 +40,7 @@ body { margin: 0 auto; max-width: 86ch; font: 13px/1.45 ui-monospace, "SF Mono",
 @media (min-width: 1024px) { body { font-size: 14px; } }
 pre { margin: 0; font: inherit; white-space: pre; overflow-x: auto; }
 .text { margin: 0 0 .7em 2ch; }
+.projects { display: flex; flex-wrap: wrap; gap: .6em 2ch; }
 .flow { white-space: pre-wrap; overflow-wrap: anywhere; }
 a { color: inherit; }
 h1, h2 { font: inherit; margin: 0; }
@@ -104,6 +106,11 @@ Browsers run the same algorithm as the native B580 verifier (WebGPU + WebAssembl
 and a browser slice only counts when a second device reproduces it bit for bit.
 Phones run a lighter mode (keep the screen on). The server itself verifies with
 its spare CPU. Raw board: <a href="/board">/board</a> (try: curl goldbach.net01.io/board).</p>
+<nav class="text projects" aria-label="Other net01.io sites">
+  <a href="https://net01.io/">net01.io</a>
+  <a href="https://erdos.net01.io/">Erdős Problems progress history</a>
+  <a href="https://eois.net01.io/">OEIS® sequence count history</a>
+</nav>
 </main>
 <script type="application/json" id="live-init"><!--LIVE--></script>
 <script type="module" src="app.js"></script>
